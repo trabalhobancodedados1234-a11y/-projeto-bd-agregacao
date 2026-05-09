@@ -1,5 +1,13 @@
 # Projeto BD — Agregação, Entidade Fraca e Autorelacionamento
 
+##  Alunos
+- Carlos Eduardo Passos Silva
+- Eduardo Micael Saraiva Maia
+- Joaquim Camillo pereira neto
+- Lucas Gabriel Barreto Oliveira
+
+--
+
 Projeto desenvolvido para a disciplina de Banco de Dados, demonstrando na prática três conceitos avançados de modelagem relacional usando **PostgreSQL**.
 
 ---
